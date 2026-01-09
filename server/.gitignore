@@ -1,0 +1,21 @@
+# Fichiers d'environnement
+.env
+
+# Node modules
+node_modules/
+
+# Fichiers de build
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Fichiers de l'éditeur
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
